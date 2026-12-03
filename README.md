@@ -4,8 +4,8 @@ The product site and app privacy policy for EveryBattery on iPhone, iPad and Mac
 
 GitHub Pages publishes the root of `main` directly. The custom domain and `/privacy/` route are used by installed copies of EveryBattery and its App Store privacy metadata.
 
-- [Home](https://batterysynceverywhere.url2.at/)
-- [Privacy policy](https://batterysynceverywhere.url2.at/privacy/)
+- [Home](https://everybattery.url2.at/)
+- [Privacy policy](https://everybattery.url2.at/privacy/)
 - [Support and feedback](https://github.com/akhil-code/EveryBattery-pages/issues)
 
 ## Home page
@@ -23,6 +23,8 @@ The home page is plain HTML, CSS and JavaScript with no build step.
 | `assets/og-card.png` | 1200 × 630 image for link previews |
 
 Readings and names on the page (Sam, Alex) are examples. The page respects Reduce Motion and works without JavaScript; the interactive demos then stay in their starting state.
+
+GitHub Pages lets browsers cache files for 10 minutes. When you change `assets/home.css` or `assets/home.js`, bump the `?v=` date on their tags in `index.html` so visitors don't get new HTML with an old stylesheet or script.
 
 To preview locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
 
