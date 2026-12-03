@@ -7,3 +7,28 @@ GitHub Pages publishes the root of `main` directly. The custom domain and `/priv
 - [Home](https://batterysynceverywhere.url2.at/)
 - [Privacy policy](https://batterysynceverywhere.url2.at/privacy/)
 - [Support and feedback](https://github.com/akhil-code/EveryBattery-pages/issues)
+
+## Home page
+
+The home page is plain HTML, CSS and JavaScript with no build step.
+
+| File | What it holds |
+|---|---|
+| `index.html` | Page content |
+| `assets/home.css` | Styles for the home page (the privacy page keeps using `assets/site.css`) |
+| `assets/home.js` | Scroll reveals, the light/Pastel Night switch, the How it works diagram, the alert and fresh-reading demos, and the sideways screen tour |
+| `assets/screens/` | App screens as WebP, rendered from the app design boards at 2x |
+| `assets/fonts/` | Plus Jakarta Sans, Inter and Instrument Serif (Latin subsets, SIL Open Font License, see `OFL.txt`) |
+| `assets/icon-light.svg`, `assets/icon-dark.svg` | The outlet icon. Use the dark icon on Cue Yellow and the light icon everywhere else |
+| `assets/og-card.png` | 1200 × 630 image for link previews |
+
+Readings and names on the page (Sam, Alex) are examples. The page respects Reduce Motion and works without JavaScript; the interactive demos then stay in their starting state.
+
+To preview locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
+
+## Launch day
+
+1. In `index.html`, put the App Store link in `data-app-store-url` on the `<body>` tag. Every "Coming soon" badge then becomes a "Download on the App Store" link, and text marked `data-launch-text` (the closing line and the first FAQ answer) switches to its launch wording.
+2. Apple's guidelines ask for the official badge artwork. Download the black "Download on the App Store" badge from Apple's marketing resources and swap it into the two `.store-badge` elements if you want the official badge instead of the text pill.
+3. Add the Smart App Banner to `<head>`: `<meta name="apple-itunes-app" content="app-id=YOUR_APP_ID">`.
+4. Update the "Coming soon" wording in the `<meta name="description">` and `og:description` tags, and re-export `assets/og-card.png` if the preview should drop "Coming soon".
