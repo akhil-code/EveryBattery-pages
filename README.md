@@ -19,7 +19,8 @@ The home page is plain HTML, CSS and JavaScript with no build step.
 | `assets/home.js` | Scroll reveals, the light/Pastel Night switch, the How it works diagram, the alert and fresh-reading demos, and the sideways screen tour |
 | `assets/screens/` | App screens as WebP, rendered from the app design boards at 2x |
 | `assets/fonts/` | Plus Jakarta Sans, Inter and Instrument Serif (Latin subsets, SIL Open Font License, see `OFL.txt`) |
-| `assets/icon-light.svg`, `assets/icon-dark.svg` | The outlet icon. Use the dark icon on Cue Yellow and the light icon everywhere else |
+| `assets/icon-light.svg` | The outlet icon, used everywhere on the page. On Cue Yellow, add an ink ring in CSS |
+| `assets/icon-dark.svg` | Dark version of the outlet icon. Not used on the page |
 | `assets/og-card.png` | 1200 × 630 image for link previews |
 
 Readings and names on the page (Sam, Alex) are examples. The page respects Reduce Motion and works without JavaScript; the interactive demos then stay in their starting state.

@@ -243,8 +243,9 @@ a.store-badge:hover { transform: translateY(-2px); box-shadow: 0 20px 36px -18px
   font: 800 1.22rem/1 var(--display); letter-spacing: -.04em; text-decoration: none;
 }
 .brand img { border-radius: 22.37%; }
-.brand-icon--light, .top.is-scrolled .brand-icon--dark { display: none; }
-.top.is-scrolled .brand-icon--light { display: block; }
+/* On yellow, an ink ring separates the yellow icon from the background. */
+.brand-icon { box-shadow: 0 0 0 2px var(--ink); transition: box-shadow .35s; }
+.top.is-scrolled .brand-icon { box-shadow: 0 0 0 0 var(--ink); }
 .top-nav { display: flex; gap: 2px; margin-left: auto; }
 .top-nav a {
   padding: 10px 14px; border-radius: 99px;
@@ -710,7 +711,7 @@ a.store-badge:hover { transform: translateY(-2px); box-shadow: 0 20px 36px -18px
 /* ---------- Finale ---------- */
 .finale { overflow: hidden; padding-top: clamp(96px, 11vw, 150px); background: var(--cue); text-align: center; }
 .finale-inner { display: flex; flex-direction: column; align-items: center; }
-.finale-icon { width: clamp(96px, 10vw, 132px); border-radius: 22.37%; box-shadow: 0 30px 50px -24px rgba(70, 45, 0, .6); }
+.finale-icon { width: clamp(96px, 10vw, 132px); border-radius: 22.37%; box-shadow: 0 0 0 5px var(--ink), 0 30px 50px -24px rgba(70, 45, 0, .6); }
 .finale h2 { margin-top: 32px; font-size: clamp(2.7rem, 1.3rem + 5.4vw, 6rem); letter-spacing: -.048em; }
 .finale .lede { margin: 18px auto 0; }
 .store-badge--center { margin-top: 32px; }
